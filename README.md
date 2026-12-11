@@ -3,14 +3,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Piyush%20Kumar&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=BTech%20CSE%20(Class%20of%202027)%20%C2%B7%20KL%20University&descSize=17&descAlignY=62" width="100%"/>
 
 <a href="https://github.com/piyrk">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=58A6FF&center=true&vCenter=true&width=640&lines=Team+Lead+%40+ClimateRice-AI+%F0%9F%8C%BE;Infosys+DSE+Selected+%E2%9C%A8;Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+FastAPI;Building+AI+for+Climate-Resilient+Agriculture" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&lines=Team+Lead+%40+ClimateRice-AI+%F0%9F%8C%BE;Building+Universal+Clipper+%F0%9F%8E%AC;Aspiring+AI+Engineer+(GenAI);Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+FastAPI+%C2%B7+React" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=piyrk&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 <a href="https://github.com/piyrk?tab=followers"><img src="https://img.shields.io/github/followers/piyrk?label=Followers&style=flat&color=0e75b6" alt="Followers" /></a>
-<a href="https://github.com/piyrk?tab=following"><img src="https://img.shields.io/github/following/piyrk?label=Following&style=flat&color=0e75b6" alt="Following" /></a>
+<a href="https://doi.org/10.5281/zenodo.24562891"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24562891.svg" alt="Zenodo DOI" /></a>
 
 </div>
 
@@ -20,22 +20,22 @@
 
 ## 🙋‍♂️ About Me
 
-- 🎓 Final-year **BTech CSE** student at **KL University**, Vaddeswaram — CGPA **9.18**
-- 🌾 **Team Lead** of a 4-member capstone team building **ClimateRice-AI** — an AI system for climate resilience in agriculture (multimodal rice-yield prediction for Indian districts, live in production)
-- 💼 Selected as **Digital Specialist Engineer (Trainee)** at **Infosys** — ₹6.25 LPA + ₹75K joining bonus
-- 🛠️ I build with **Java · Spring Boot · Python · FastAPI · MySQL**, and hold **ServiceNow CSA + CAD** certifications
+- 🎓 Final-year **BTech CSE** student at **KL University**, Vaddeswaram, Andhra Pradesh
+- 🌾 **Team Lead** of a 4-member capstone team building **ClimateRice-AI** — a live AI system for climate resilience in agriculture (multimodal rice-yield prediction for 25 Indian districts, in production)
+- 📄 Co-author of the preprint **"Predicting Crop Yield with Multimodal Deep Learning"** — [Zenodo, DOI 10.5281/zenodo.24562891](https://doi.org/10.5281/zenodo.24562891)
+- 🎬 Building **Universal Clipper** — an AI pipeline that turns long videos & livestreams into vertical Shorts/Reels, now a full web product (React + TypeScript over FastAPI)
+- 🛠️ I build with **Java · Spring Boot · Python · FastAPI · React · TypeScript**, and hold **ServiceNow CSA + CAD** certifications
 - 🧠 Keen interest in **DSA / algorithmic problem solving**
-- 🎯 Preparing for **GATE CS 2027** (IIT Madras)
+- 🎯 Preparing for **GATE CS 2027** (IIT Madras) · on a 6-month path to **AI Engineer (GenAI)**
 - 📍 Andhra Pradesh, India
 
 <details>
 <summary><b>🎯 What I'm working towards</b></summary>
 <br/>
 
+- 🤖 **AI Engineer (GenAI)** — 6-month roadmap: React/TypeScript product → backend depth → data engineering → RAG application → system design
 - 📝 **GATE CS 2027** (IIT Madras) — deep in preparation alongside the final year
-- 🏢 Joining **Infosys** as a Digital Specialist Engineer after graduation (2027)
-- 📄 Publishing the ClimateRice-AI work — turning the capstone into a research paper
-- 🌱 Levelling up on system design and full-stack development
+- 📄 Taking the ClimateRice-AI preprint to a peer-reviewed journal
 
 </details>
 
@@ -49,23 +49,25 @@
 <a href="https://github.com/piyrk/Multimodal_Rice_Yield_2">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=piyrk&repo=Multimodal_Rice_Yield_2&theme=tokyonight&hide_border=true" alt="ClimateRice-AI" />
 </a>
-<a href="https://github.com/piyrk/fsad-car_rental">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=piyrk&repo=fsad-car_rental&theme=tokyonight&hide_border=true" alt="Car Rental System" />
+<a href="https://github.com/piyrk/videoclipper">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=piyrk&repo=videoclipper&theme=tokyonight&hide_border=true" alt="Universal Clipper" />
 </a>
 </div>
 
-**🌾 ClimateRice-AI** — FastAPI + React system that predicts Kharif rice yield for 25 districts from measured weather (NASA POWER), satellite vegetation (MODIS) and recorded yield history (DES APY). Deployed model: an observational FusionNet with split-conformal prediction intervals, live season estimates refreshed weekly, a farmer dashboard that answers questions by voice in English, Hindi and Telugu, and Telegram season alerts.
-🔗 Live: [frontend-gilt-chi-35.vercel.app](https://frontend-gilt-chi-35.vercel.app) · [API](https://climaterice-api.onrender.com/api/v1/health)
+**🌾 ClimateRice-AI** — FastAPI + React system that predicts Kharif rice yield for 25 districts from measured weather (NASA POWER), satellite vegetation (MODIS) and recorded yield history (DES APY). Deployed model: an observational FusionNet with split-conformal prediction intervals (85.42% calibrated coverage), live season estimates refreshed weekly, a farmer dashboard that answers questions by voice in English, Hindi and Telugu, and Telegram season alerts.
+🔗 Live: [frontend-gilt-chi-35.vercel.app](https://frontend-gilt-chi-35.vercel.app) · [API](https://climaterice-api.onrender.com/api/v1/health) · 📄 [Preprint (Zenodo)](https://doi.org/10.5281/zenodo.24562891)
+
+**🎬 Universal Clipper** — Autonomous pipeline that turns long YouTube videos, livestreams and local files into 9:16 vertical Shorts/Reels: Whisper transcription, viral-hook scoring (text + audio energy), face-tracked rendering with karaoke captions, punch-in zooms, SFX and hook overlays, and one-click publishing to YouTube Shorts & Instagram Reels — all behind a React + TypeScript web product with client workspaces and a feedback dataset that learns from every review decision.
 
 <details>
 <summary><b>📌 More about the capstone — Project 19, "AI for Climate Resilience in Agriculture"</b></summary>
 <br/>
 
 - Five objectives: climate-impact prediction (ISO 14090), water management advisory (ISO 14044), crop-variety recommendation, pest/disease alerts, and a farmer dashboard (ISO 9241)
-- Genuine observational panel: 427 district-year rows, 12 districts, 2000–2024 — no synthetic yields in the deployed model
+- Genuine observational panel: 427 district-year rows, 2000–2024 — no synthetic yields in the deployed model
 - Recorded yields end at 2024; 2025–2026 are clearly labelled weather-observed season **estimates**
 - Mentored by **Dr. E. Raveendra Reddy**, Dept. of CSE, KL University
-- Team: Rajesh Nemalipuri · Lakshmi Pavani · Mullapudi Pravallika
+- Team: Rajesh Nemalipuri · Lakshmi Pavani · Mullapudi Sri Pravallika
 
 </details>
 
@@ -85,13 +87,14 @@
 ## 🧰 Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,mysql,git,github,vscode,postman,linux,pytorch,react,js,html,css&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,react,mysql,postgres,redis,docker,git,github,vscode,postman,linux,pytorch,js,html,css&theme=dark" alt="Tech stack" />
 </div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/ServiceNow-CSA%20%2B%20CAD-62D84E?style=flat&logo=servicenow&logoColor=white" alt="ServiceNow CSA + CAD" />
 <img src="https://img.shields.io/badge/Focus-DSA%20%26%20Problem%20Solving-blue?style=flat" alt="DSA focus" />
 <img src="https://img.shields.io/badge/ML-PyTorch%20%7C%20XGBoost%20%7C%20scikit--learn-orange?style=flat" alt="ML stack" />
+<img src="https://img.shields.io/badge/GenAI-RAG%20%7C%20LLM%20APIs-purple?style=flat" alt="GenAI" />
 </div>
 
 ---
